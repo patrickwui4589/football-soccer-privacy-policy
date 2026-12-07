@@ -44,6 +44,7 @@ Les services susceptibles d'être utilisés comprennent notamment :
 - **Firebase / Google :** services techniques et notifications push, notamment Firebase Cloud Messaging. Les données techniques et les jetons nécessaires à l'acheminement des notifications peuvent être traités.
 - **Yodo1 MAS et ses partenaires de médiation publicitaire :** intégration, diffusion et mesure des publicités. Selon les réseaux publicitaires activés, les autorisations et les choix de l'utilisateur, des identifiants publicitaires, des informations sur l'appareil et des données d'interaction avec les publicités peuvent être traités.
 - **Fournisseurs de données footballistiques :** récupération et affichage des scores, calendriers, résultats, classements et statistiques.
+- **Contenu externe sur certaines versions :** la version Android peut proposer un accès à un site tiers de pronostics dans une rubrique dédiée. Lorsque vous ouvrez ce contenu, le site tiers peut traiter des données selon ses propres pratiques et sa propre politique de confidentialité. Cette fonctionnalité n'est pas proposée dans la version iOS concernée par cette politique. Vous pouvez consulter les informations du site tiers avant de l'utiliser.
 
 La liste exacte des partenaires publicitaires peut varier selon la configuration et les réseaux activés dans le SDK Yodo1 MAS. Chaque prestataire peut avoir ses propres pratiques de collecte, de conservation et de partage des données. Nous vous invitons à consulter leurs politiques de confidentialité.
 
